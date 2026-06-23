@@ -104,7 +104,7 @@ class MessageEntity(Object):
     async def write(self):
         args = self.__dict__.copy()
 
-        for arg in ("_client", "type", "user"):
+        for arg in ("_client", "_raw", "type", "user"):
             args.pop(arg)
 
         if self.user:
